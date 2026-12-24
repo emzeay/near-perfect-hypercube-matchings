@@ -1,5 +1,7 @@
 # Near-perfect matchings in large hypercubes extend to Hamilton cycles
 
+> For more related results, please see the [ruskey-savage conjecture](https://github.com/emzeay/ruskey-savage-conjecture) repository.
+
 Lean 4 formalization of a partial result on the **Ruskey-Savage conjecture**, which asks whether every matching in a hypercube extends to a Hamilton cycle.
 
 **Preliminary manuscript.** The proof is an early draft shared for feedback. The exposition may change as the argument is revised and simplified. Lean’s kernel has checked the formal proof with the published results listed below as explicit hypotheses. External independent mathematical review has *not* been completed.
