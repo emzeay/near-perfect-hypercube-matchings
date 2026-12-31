@@ -6,9 +6,9 @@ Lean 4 formalization of a partial result on the **Ruskey-Savage conjecture**, wh
 
 **Preliminary manuscript.** The proof is an early draft shared for feedback. The exposition may change as the argument is revised and simplified. Lean’s kernel has checked the formal proof with the published results listed below as explicit hypotheses. External independent mathematical review has *not* been completed.
 
-**Reading the result.** The draft in [proof.pdf](proof.pdf) states the theorem and gives the mathematical proof. The verification commands and a guide to the Lean modules are below.
+**Reading the result.** The draft in [proof-ai-generated.pdf](proof-ai-generated.pdf) states the theorem and gives the mathematical proof. The verification commands and a guide to the Lean modules are below.
 
-**AI disclosure.** Various AI tools assisted with mathematical exploration, checking arguments, drafting the manuscript, and developing the Lean formalization.
+**AI disclosure.** The manuscript was generated with substantial AI assistance. AI tools also assisted with mathematical exploration, checking arguments, and developing the Lean formalization. Citations and attribution to prior work may be incomplete. Corrections and additional references are welcome.
 
 ## Statement
 
@@ -46,7 +46,7 @@ There are published results that are explicit hypotheses of the main theorem. Th
 
 ## Reading the proof
 
-Start with [proof.pdf](proof.pdf). The proof builds paths through the uncovered vertices, completes a pairing of their endpoints using cube edges, and expands the paths into a Hamilton cycle containing the given matching.
+Start with [proof-ai-generated.pdf](proof-ai-generated.pdf). The proof builds paths through the uncovered vertices, completes a pairing of their endpoints using cube edges, and expands the paths into a Hamilton cycle containing the given matching.
 
 Note that `X1362` was the internal label for this result during development. It appears in the names of the Lean proof modules.
 
