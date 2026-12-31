@@ -67,6 +67,8 @@ For a route through the formalization:
    completes the endpoint pairing, and [Hamilton cycle assembly](NearPerfectHypercubeMatchings/X1362/HighAssembly.lean)
    expands the pairing back into the original cube.
 
-## License
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
 
 Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
